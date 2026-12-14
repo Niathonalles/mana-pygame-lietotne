@@ -51,4 +51,24 @@ while darbojas:
             abols.y = 0
 
         if abols.top > AUGSTUMS:
-            spele_beigusies = True   
+            spele_beigusies = True 
+      ekrans.fill(FONS)
+    pygame.draw.rect(ekrans, GROZA_KRASA, grozs)
+    pygame.draw.ellipse(ekrans, ABOLA_KRASA, abols)
+
+    teksts = fonts.render(f"Punkti: {punkti}", True, TEKSTA_KRASA)
+    ekrans.blit(teksts, (15, 15))
+
+    if spele_beigusies:
+        beigu_teksts = lielais_fonts.render("GAME OVER!", True, ABOLA_KRASA)
+        punktu_teksts = fonts.render(f"Tavi punkti: {punkti}", True, TEKSTA_KRASA)
+        restart_teksts = fonts.render("Spied SPACE, lai spēlētu vēlreiz", True, TEKSTA_KRASA)
+
+        ekrans.blit(beigu_teksts, (PLATUMS // 2 - beigu_teksts.get_width() // 2, 170))
+        ekrans.blit(punktu_teksts, (PLATUMS // 2 - punktu_teksts.get_width() // 2, 230))
+        ekrans.blit(restart_teksts, (PLATUMS // 2 - restart_teksts.get_width() // 2, 270))
+
+    pygame.display.flip()
+    pulkstenis.tick(60)
+
+pygame.quit()      
