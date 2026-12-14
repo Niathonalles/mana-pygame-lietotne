@@ -22,3 +22,24 @@ grozs = pygame.Rect(210, 440, 80, 30)
 abols = pygame.Rect(random.randint(20, PLATUMS - 45), 0, 25, 25)
 punkti = 0
 spele_beigusies = False      # Seko līdzi, vai spēle vēl notiek
+
+darbojas = True
+while darbojas:
+    for notikums in pygame.event.get():
+        if notikums.type == pygame.QUIT:
+            darbojas = False
+
+        if notikums.type == pygame.KEYDOWN and spele_beigusies:
+            if notikums.key == pygame.K_SPACE:
+                spele_beigusies = False
+                punkti = 0
+                grozs.x = 210
+                abols.x = random.randint(20, PLATUMS - 45)
+                abols.y = 0
+
+    if not spele_beigusies:
+        taustini = pygame.key.get_pressed()
+        if taustini[pygame.K_LEFT] and grozs.left > 0:
+            grozs.x -= ATRUMS
+        if taustini[pygame.K_RIGHT] and grozs.right < PLATUMS:
+            grozs.x += ATRUMS
