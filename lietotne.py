@@ -32,4 +32,20 @@ while darbojas:
     pygame.display.flip()
     pulkstenis.tick(60)
 
+import pygame
+import random  # <--- JAUNS
+
+ABOLA_KRASA = (220, 30, 30)  # <--- JAUNS
+ABOLA_ATRUMS = 5  # <--- JAUNS
+
+    # Ābola krišana <--- JAUNS
+    abols.y += ABOLA_ATRUMS
+
+    ekrans.fill(FONS)
+    pygame.draw.rect(ekrans, GROZA_KRASA, grozs)
+    pygame.draw.ellipse(ekrans, ABOLA_KRASA, abols)  # <--- JAUNS
+
+    pygame.display.flip()
+    pulkstenis.tick(60)
+
 pygame.quit()
