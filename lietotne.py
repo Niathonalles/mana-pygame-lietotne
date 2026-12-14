@@ -52,7 +52,7 @@ while darbojas:
 
         if abols.top > AUGSTUMS:
             spele_beigusies = True 
-      ekrans.fill(FONS)
+    ekrans.fill(FONS)
     pygame.draw.rect(ekrans, GROZA_KRASA, grozs)
     pygame.draw.ellipse(ekrans, ABOLA_KRASA, abols)
 
