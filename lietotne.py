@@ -43,3 +43,12 @@ while darbojas:
             grozs.x -= ATRUMS
         if taustini[pygame.K_RIGHT] and grozs.right < PLATUMS:
             grozs.x += ATRUMS
+        abols.y += ABOLA_ATRUMS
+
+        if grozs.colliderect(abols):
+            punkti += 1
+            abols.x = random.randint(20, PLATUMS - 45)
+            abols.y = 0
+
+        if abols.top > AUGSTUMS:
+            spele_beigusies = True   
