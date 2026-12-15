@@ -35,3 +35,6 @@ Spēles kods tika veidots pakāpeniski 4 posmos (*commits*), katrā pievienojot 
 * **Kāpēc tas ir svarīgi:** Padara projektu par pilnvērtīgu spēli ar skaidru zaudējuma nosacījumu un ērtu atkārtotu spēlēšanu, nepārstartējot programmu.
 
 ---
+### Mākslīgā intelekta izmantošana
+* MI tika izmantots koda izveidē un kļūdu labošanā.
+
