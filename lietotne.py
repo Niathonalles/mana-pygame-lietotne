@@ -56,8 +56,10 @@ while darbojas:
     pygame.draw.rect(ekrans, GROZA_KRASA, grozs)
     pygame.draw.ellipse(ekrans, ABOLA_KRASA, abols)
 
-    teksts = fonts.render(f"Punkti: {punkti}", True, TEKSTA_KRASA)
-    ekrans.blit(teksts, (15, 15))
+    teksts1 = fonts.render(f"Punkti: {punkti}", True, TEKSTA_KRASA)
+    teksts2 = fonts.render("Kustini groziņu ar labo un kreiso bultiņu!", True, TEKSTA_KRASA)
+    ekrans.blit(teksts1, (15, 15))
+    ekrans.blit(teksts2, (15, 50))
 
     if spele_beigusies:
         beigu_teksts = lielais_fonts.render("GAME OVER!", True, ABOLA_KRASA)
