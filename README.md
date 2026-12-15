@@ -36,5 +36,5 @@ Spēles kods tika veidots pakāpeniski 4 posmos (*commits*), katrā pievienojot 
 
 ---
 ### Mākslīgā intelekta izmantošana
-* MI tika izmantots koda izveidē un kļūdu labošanā.
+* MI tika izmantots koda izveidē, kļūdu labošanā un README izveidē.
 
