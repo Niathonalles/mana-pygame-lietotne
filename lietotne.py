@@ -16,7 +16,10 @@ ekrans = pygame.display.set_mode((PLATUMS, AUGSTUMS))
 pygame.display.set_caption("Ābolu ķērājs v1.1")
 pulkstenis = pygame.time.Clock()
 fonts = pygame.font.SysFont("Arial", 24, bold=True)
-lielais_fonts = pygame.font.SysFont("Arial", 44, bold=True)  # Fonts priekš GAME OVER
+lielais_fonts = pygame.font.SysFont("Arial", 44, bold=True)# Fonts priekš GAME OVER
+
+abola_bilde = pygame.image.load("abols.png").convert_alpha()
+abola_bilde = pygame.transform.scale(abola_bilde, (25, 25))
 
 grozs = pygame.Rect(210, 440, 80, 30)
 abols = pygame.Rect(random.randint(20, PLATUMS - 45), 0, 25, 25)
@@ -54,7 +57,7 @@ while darbojas:
             spele_beigusies = True 
     ekrans.fill(FONS)
     pygame.draw.rect(ekrans, GROZA_KRASA, grozs)
-    pygame.draw.ellipse(ekrans, ABOLA_KRASA, abols)
+    ekrans.blit(abola_bilde, abols)
 
     teksts1 = fonts.render(f"Punkti: {punkti}", True, TEKSTA_KRASA)
     teksts2 = fonts.render("Kustini groziņu ar labo un kreiso bultiņu!", True, TEKSTA_KRASA)
